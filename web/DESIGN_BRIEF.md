@@ -41,25 +41,10 @@ The three studies were isolated static mockups with labeled sample data. They we
 - **Lime:** The total and cost column remain the strongest values; the uninterrupted rules carry the table without card surfaces. Mobile rows retain time, model, status, tokens, and cost without horizontal scrolling.
 - **All:** Static mockups were labeled as previews, preventing sample values or activity from being mistaken for live account data. Production screenshot review caught the fixed status line covering long mobile pages; it now follows page content, and long model names wrap within the Logs table.
 
-## Direction study screenshots
-
-| Direction | 1280 px | 375 px |
-| --- | --- | --- |
-| Amber instrument | [Desktop](../screenshots/directions/amber-1280.png) | [Mobile](../screenshots/directions/amber-375.png) |
-| Cyan telemetry | [Desktop](../screenshots/directions/cyan-1280.png) | [Mobile](../screenshots/directions/cyan-375.png) |
-| Lime ledger | [Desktop](../screenshots/directions/lime-1280.png) | [Mobile](../screenshots/directions/lime-375.png) |
-
-## Selected production screenshots
-
-| Page | 1280 px | 375 px |
-| --- | --- | --- |
-| Overview, dark | [Desktop](../screenshots/tape/amber/overview-1280.png) | [Mobile](../screenshots/tape/amber/overview-375.png) |
-| Logs with request data | [Desktop](../screenshots/tape/amber/logs-1280.png) | [Mobile](../screenshots/tape/amber/logs-375.png) |
-| Credits | [Desktop](../screenshots/tape/amber/credits-1280.png) | [Mobile](../screenshots/tape/amber/credits-375.png) |
-| Keys, empty state | [Desktop](../screenshots/tape/amber/keys-empty-1280.png) | [Mobile](../screenshots/tape/amber/keys-empty-375.png) |
+Screenshot image files have been removed from the repository at the user's request. The browser test still captures responsive screenshots locally when run; `.gitignore` keeps those generated files out of future commits.
 
 The production interface is dark-first; the hand-tuned light theme remains optional. A compact navigation rail, persistent workspace status, mobile drawer, and docked Logs inspector carry the selected direction across the product without changing payment, ledger, authentication, or security semantics.
 
 ## Validation
 
-`npm run build` succeeds. `npm run test:e2e` passes the signup-to-first-request flow, verifies it stays under two minutes, checks 375 px horizontal overflow, keyboard interactions, safe text rendering, browser console errors, and CSP violations, and captures responsive screenshots for the product pages. `python -m pytest -q` passes all 81 backend tests.
+`npm run build` succeeds. `npm run test:e2e` passes the signup-to-first-request flow, verifies it stays under two minutes, checks 375 px horizontal overflow, keyboard interactions, safe text rendering, browser console errors, and CSP violations. The test captures screenshots locally, but they are not retained in the repository. `python -m pytest -q` passes all 81 backend tests.
