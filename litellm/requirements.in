@@ -1,0 +1,4 @@
+# Hash-locked LiteLLM proxy dependencies
+# Strictly exclude compromised/vulnerable versions: 1.82.7, 1.82.8, 1.107.0, and pre-1.110.2 CVEs
+litellm[proxy]>=1.110.2,!=1.82.7,!=1.82.8,!=1.107.0
+uvicorn[standard]>=0.32.0

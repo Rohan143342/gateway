@@ -1,0 +1,23 @@
+model_list:
+  - model_name: openai-gpt-5.4
+    litellm_params:
+      model: openai/gpt-5.4-2026-03-05
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai-gpt-5.4-mini
+    litellm_params:
+      model: openai/gpt-5.4-mini-2026-03-17
+      api_key: os.environ/OPENAI_API_KEY
+
+litellm_settings:
+  drop_params: true
+  num_retries: 1
+  request_timeout: 120
+  turn_off_message_logging: true
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  always_include_stream_usage: true
+  disable_spend_logs: true
+  disable_error_logs: false
+  store_model_in_db: false
+  background_health_checks: false

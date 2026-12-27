@@ -1,0 +1,3 @@
+ALTER TABLE request_logs
+    ADD COLUMN IF NOT EXISTS cache_write_5m_tokens INTEGER NOT NULL DEFAULT 0,
+    ADD COLUMN IF NOT EXISTS cache_write_1h_tokens INTEGER NOT NULL DEFAULT 0;
